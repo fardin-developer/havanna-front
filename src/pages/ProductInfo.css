@@ -1,0 +1,850 @@
+/* ProductInfo.css */
+.productpage {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.pageheading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.pageheading span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    color: #D249BF;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.pageheading span:hover {
+    color: #B93BA3;
+    transform: translateX(-3px);
+}
+
+.pageheading h5 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+}
+
+.section {
+    background: linear-gradient(135deg, #ffffff 0%, #fafafa 100%);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 
+        0 4px 12px rgba(210, 73, 191, 0.1),
+        0 2px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(210, 73, 191, 0.1);
+}
+
+.section h6 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(210, 73, 191, 0.2);
+}
+
+/* Section 1 - Game Details */
+.section1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.section1 .image {
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 
+        0 10px 30px rgba(210, 73, 191, 0.3),
+        0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    border: 4px solid rgba(210, 73, 191, 0.2);
+}
+
+.section1 .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.section1 .image:hover img {
+    transform: scale(1.1);
+}
+
+.section1 .game-title h2 {
+    font-size: 28px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #D249BF 0%, #E785D8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-align: center;
+    margin: 0;
+    margin-bottom: 8px;
+}
+
+.section1 .game-title .publisher-info {
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+    margin: 0;
+    font-weight: 500;
+}
+
+.section1 .game-title .publisher-info span {
+    font-weight: 700;
+    color: #D249BF;
+    text-transform: capitalize;
+}
+
+/* Package Categories */
+.pcategory {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    width: calc(100% + 50px);
+    margin-left: -25px;
+    margin-right: -25px;
+    padding-left: 25px;
+    padding-right: 25px;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+}
+
+.pcategory::-webkit-scrollbar {
+    height: 6px;
+}
+
+.pcategory::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.pcategory::-webkit-scrollbar-thumb {
+    background: linear-gradient(90deg, #D249BF, #E785D8);
+    border-radius: 10px;
+}
+
+.pc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+    min-width: 110px;
+    max-width: 110px;
+    width: 110px;
+    background: #fff;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.pc img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.pc p {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    line-height: 1.3;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    min-height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pc:hover {
+    border-color: #D249BF;
+    box-shadow: 0 4px 12px rgba(210, 73, 191, 0.2);
+    transform: translateY(-2px);
+}
+
+.pc.active {
+    border-color: #D249BF;
+    background: linear-gradient(135deg, #D249BF 0%, #E785D8 100%);
+    box-shadow: 0 6px 16px rgba(210, 73, 191, 0.3);
+}
+
+.pc.active p {
+    color: #fff;
+    font-weight: 700;
+}
+
+/* Package Container */
+.packages {
+    margin-top: 20px;
+}
+
+.package-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 18px;
+    width: 100%;
+}
+
+/* Individual Amount Package */
+.amount {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 12px 15px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    cursor: pointer;
+    text-align: center;
+    background: linear-gradient(145deg, #ffffff 0%, #fef5fd 100%);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 
+        0 2px 8px rgba(210, 73, 191, 0.08),
+        0 1px 3px rgba(0, 0, 0, 0.05);
+    min-height: 180px;
+}
+
+/* Instant Badge */
+.amount .instant-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    box-shadow: 0 2px 6px rgba(255, 165, 0, 0.3);
+    z-index: 2;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Decorative elements */
+.amount::before {
+    content: '✦';
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 14px;
+    color: #E785D8;
+    opacity: 0.3;
+    transition: all 0.4s ease;
+}
+
+.amount::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #D249BF 0%, #E785D8 50%, #CF93C4 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.amount > * {
+    position: relative;
+    z-index: 1;
+}
+
+.amount img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin-bottom: 12px;
+    filter: drop-shadow(0 2px 6px rgba(210, 73, 191, 0.2));
+    transition: all 0.4s ease;
+}
+
+.amount span {
+    font-size: 13px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+    line-height: 1.4;
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.amount span small {
+    display: block;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.amount .price {
+    font-size: 18px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #D249BF 0%, #E785D8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    transition: all 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 12px;
+    background-color: rgba(210, 73, 191, 0.08);
+    background-image: linear-gradient(135deg, #D249BF 0%, #E785D8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.amount:hover {
+    border-color: rgba(210, 73, 191, 0.3);
+    box-shadow: 
+        0 8px 24px rgba(210, 73, 191, 0.2),
+        0 4px 8px rgba(0, 0, 0, 0.08);
+    transform: translateY(-6px) scale(1.02);
+    background: linear-gradient(145deg, #ffffff 0%, #fff5fe 100%);
+}
+
+.amount:hover::before {
+    opacity: 0.6;
+    transform: rotate(45deg) scale(1.2);
+}
+
+.amount:hover img {
+    transform: scale(1.15) rotate(5deg);
+    filter: drop-shadow(0 4px 12px rgba(210, 73, 191, 0.35));
+}
+
+.amount.active {
+    border-color: #D249BF;
+    background: linear-gradient(145deg, #D249BF 0%, #E785D8 100%);
+    box-shadow: 
+        0 10px 30px rgba(210, 73, 191, 0.4),
+        0 5px 12px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    transform: translateY(-6px) scale(1.05);
+}
+
+.amount.active::before {
+    opacity: 1;
+    color: #fff;
+    transform: rotate(45deg) scale(1.3);
+}
+
+.amount.active::after {
+    opacity: 0;
+}
+
+.amount.active img {
+    transform: scale(1.2);
+    filter: drop-shadow(0 4px 12px rgba(255, 255, 255, 0.4));
+}
+
+.amount.active span {
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.amount.active span small {
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.amount.active .price {
+    background: #fff;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: none;
+    font-weight: 900;
+}
+
+/* Section 2 - Enter Details */
+.section2 {
+    margin-top: 20px;
+}
+
+.section2 .field {
+    margin-bottom: 20px;
+}
+
+.section2 .field label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.section2 .player-tag {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    background: #fff;
+}
+
+.section2 .player-tag:focus {
+    outline: none;
+    border-color: #D249BF;
+    box-shadow: 0 0 0 3px rgba(210, 73, 191, 0.1);
+}
+
+.section2 .player-tag::placeholder {
+    color: #999;
+}
+
+/* Validation Form */
+.validation-form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.validation-status {
+    padding: 12px 16px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.validation-status.checking {
+    background: #e6f3ff;
+    color: #0066cc;
+    border: 1px solid #b3d9ff;
+}
+
+.validation-status.valid {
+    background: #e6f9f0;
+    color: #00994d;
+    border: 1px solid #80dfb3;
+}
+
+.validation-status.invalid {
+    background: #ffe6e6;
+    color: #cc0000;
+    border: 1px solid #ffb3b3;
+}
+
+.validation-status .validation-icon {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.validate-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #D249BF 0%, #E785D8 100%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(210, 73, 191, 0.3);
+}
+
+.validate-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(210, 73, 191, 0.4);
+}
+
+.validate-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.validate-btn .validate-icon {
+    font-size: 18px;
+}
+
+/* Payment Section */
+.payment-section {
+    margin-top: 30px;
+}
+
+.payment-section h6 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(210, 73, 191, 0.2);
+}
+
+.payment-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.payment-method {
+    background: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.payment-method:hover {
+    border-color: #D249BF;
+    box-shadow: 0 6px 20px rgba(210, 73, 191, 0.2);
+}
+
+.payment-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.payment-info img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.payment-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+    margin: 0 0 5px 0;
+}
+
+.balance-info {
+    font-size: 13px;
+    color: #666;
+    margin: 0;
+}
+
+.upi-apps {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.upi-apps img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.payment-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.wallet-btn {
+    background: linear-gradient(135deg, #D249BF 0%, #E785D8 100%);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(210, 73, 191, 0.3);
+}
+
+.wallet-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(210, 73, 191, 0.4);
+}
+
+.upi-btn {
+    background: linear-gradient(135deg, #4CAF50 0%, #66BB6A 100%);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.upi-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(76, 175, 80, 0.4);
+}
+
+.payment-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.login-prompt {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.login-btn {
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #D249BF 0%, #E785D8 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(210, 73, 191, 0.3);
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(210, 73, 191, 0.4);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 786px) {
+    .productpage {
+        padding: 15px;
+    }
+
+    .section {
+        padding: 20px;
+        overflow: hidden;
+    }
+
+    .section1 .image {
+        width: 150px;
+        height: 150px;
+    }
+
+    .section1 .game-title h2 {
+        font-size: 24px;
+    }
+
+    .section1 .game-title .publisher-info {
+        font-size: 13px;
+    }
+
+    .pcategory {
+        width: calc(100% + 40px);
+        margin-left: -20px;
+        margin-right: -20px;
+        padding-left: 20px;
+        padding-right: 20px;
+        gap: 10px;
+    }
+
+    .pc {
+        min-width: 95px;
+        max-width: 95px;
+        width: 95px;
+        padding: 10px 12px;
+        flex-shrink: 0;
+    }
+
+    .pc img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .pc p {
+        font-size: 11px;
+        line-height: 1.2;
+        min-height: 28px;
+    }
+
+    .package-container {
+        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+        gap: 10px;
+    }
+
+    .amount {
+        padding: 15px 10px 12px;
+        min-height: 160px;
+        border-radius: 16px;
+    }
+
+    .amount .instant-badge {
+        font-size: 9px;
+        padding: 3px 6px;
+        top: 6px;
+        left: 6px;
+        border-radius: 6px;
+    }
+
+    .amount::before {
+        font-size: 12px;
+        top: 6px;
+        right: 6px;
+    }
+
+    .amount img {
+        width: 45px;
+        height: 45px;
+        margin-bottom: 10px;
+    }
+
+    .amount span {
+        font-size: 11px;
+        min-height: 32px;
+    }
+
+    .amount span small {
+        font-size: 10.5px;
+    }
+
+    .amount .price {
+        font-size: 15px;
+        padding: 6px 12px;
+    }
+
+    .payment-options {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .productpage {
+        padding: 10px;
+    }
+
+    .pageheading {
+        margin-bottom: 15px;
+    }
+
+    .pageheading h5 {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 15px;
+        overflow: hidden;
+    }
+
+    .section h6 {
+        font-size: 16px;
+    }
+
+    .section1 {
+        padding: 20px 15px;
+    }
+
+    .section1 .image {
+        width: 120px;
+        height: 120px;
+    }
+
+    .section1 .game-title h2 {
+        font-size: 20px;
+    }
+
+    .section1 .game-title .publisher-info {
+        font-size: 12px;
+    }
+
+    /* Full width scrolling for categories on mobile */
+    .pcategory {
+        width: calc(100% + 30px);
+        margin-left: -15px;
+        margin-right: -15px;
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-bottom: 10px;
+        gap: 8px;
+    }
+
+    .pc {
+        min-width: 85px;
+        max-width: 85px;
+        width: 85px;
+        padding: 8px 10px;
+        flex-shrink: 0;
+    }
+
+    .pc img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .pc p {
+        font-size: 9.5px;
+        line-height: 1.2;
+        min-height: 24px;
+    }
+
+    .package-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .amount {
+        padding: 12px 8px 10px;
+        min-height: 145px;
+        border-radius: 14px;
+    }
+
+    .amount .instant-badge {
+        font-size: 8px;
+        padding: 2px 5px;
+        top: 5px;
+        left: 5px;
+        border-radius: 5px;
+    }
+
+    .amount::before {
+        font-size: 10px;
+        top: 5px;
+        right: 5px;
+    }
+
+    .amount img {
+        width: 38px;
+        height: 38px;
+        margin-bottom: 8px;
+    }
+
+    .amount span {
+        font-size: 10px;
+        min-height: 28px;
+        margin-bottom: 8px;
+    }
+
+    .amount span small {
+        font-size: 9.5px;
+    }
+
+    .amount .price {
+        font-size: 13px;
+        padding: 5px 10px;
+        border-radius: 10px;
+    }
+}

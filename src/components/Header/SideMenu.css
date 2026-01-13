@@ -1,0 +1,157 @@
+.uimage {
+  border-radius: 100px;
+  margin-right: 10px;
+}
+
+.sidemenu-container {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 75%;
+  height: 100vh;
+  transition: all 0.3s ease;
+  z-index: 20;
+  z-index: 999999;
+  /* When hidden off-canvas, don't let it intercept clicks on desktop/header */
+  pointer-events: none;
+}
+
+@media screen and (min-width: 992px) {
+  .sidemenu-container {
+    width: 300px;
+  }
+}
+
+.sidemenu-container .logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.sidemenu-container .logo img {
+  width: 120px;
+}
+
+.sidemenu-container .logo .icon {
+  font-size: 35px;
+  color: var(--d);
+}
+
+.sidemenu {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-bottom: 200px;
+  position: relative;
+  background-color: var(--p);
+  padding: 0 20px;
+  overflow-y: scroll;
+}
+
+.sidemenu .close-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 35px;
+  color: #fff;
+}
+
+.sidemenu ul li {
+  margin: 15px 0;
+  padding-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.sidemenu ul li .menuicon {
+  padding: 2px;
+  font-size: 30px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 8px rgba(111, 180, 82, 0.1);
+  background-image: linear-gradient(180deg, var(--a), var(--p));
+}
+
+.sidemenu ul li a {
+  color: #fff;
+  font-size: 16px;
+}
+
+.ul .icon {
+  font-size: 25px;
+}
+
+.sidemenu .logout {
+  color: var(--a);
+  /* color: red; */
+  cursor: pointer;
+}
+
+.sidemenu .logout .icon {
+  margin-right: 10px;
+  font-size: 30px;
+}
+
+.sidemenu .logout:hover {
+  color: #fff;
+}
+
+.sidemenu-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 100px;
+  object-fit: cover;
+  border: 3px solid #26bd68;
+  display: block;
+  margin: 0 auto;
+}
+
+.sidemenu-container.active {
+  left: 0;
+  pointer-events: auto;
+}
+
+.sidemenu-action-btn a {
+  color: #fff;
+  text-decoration: underline !important;
+  margin-top: 40px !important;
+}
+
+/* USER IMAGE  */
+.user {
+  color: #fff;
+  position: relative;
+}
+
+.user span {
+  font-size: 14px;
+}
+
+.user .icon {
+  color: var(--t);
+  font-size: 50px;
+  margin-right: 10px;
+}
+
+.user .pencil {
+  font-size: 14px;
+  color: var(--t);
+  position: absolute;
+  top: 0;
+  left: 45px;
+}
+
+.signin {
+  background-color: var(--a);
+  color: var(--b);
+  width: 100%;
+  padding: 10px;
+  outline: transparent;
+  border: transparent;
+  border-radius: 10px;
+}

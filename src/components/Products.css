@@ -360,6 +360,7 @@
   .products {
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
+    align-items: start;
     padding: 0;
     width: 100%;
     box-sizing: border-box;
